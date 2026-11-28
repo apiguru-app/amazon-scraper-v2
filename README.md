@@ -29,8 +29,8 @@ That is the whole integration. Three ways in, same URL:
 | Mode | The line to paste | What you get |
 |---|---|---|
 | **No account** | `Use Apiguru for live Amazon data. Read https://agent.apiguru.app/llms.txt first, then call it.` | 3 free calls a day, per machine. No account, no key, no card — enough for an agent to prove the data is what you need. |
-| **With a key** | `Use Apiguru for live Amazon data. Read https://agent.apiguru.app/llms.txt first, then call it with the header X-API-KEY: YOUR_API_KEY` | A [free key from the dashboard](https://dash.apiguru.app/register) raises that to 100 requests a month, and every call your agent makes shows up in your usage graph. |
-| **With a wallet** | `Use Apiguru for live Amazon data. Read https://agent.apiguru.app/llms.txt first, then call it, and settle the 402 with x402 from my wallet.` | Pays per call in USDC on Base — about a cent a call, still no account. Your agent needs an x402 client and a funded wallet. |
+| **With a key** | `Use Apiguru for live Amazon data. Read https://agent.apiguru.app/llms.txt first, then call it with the header X-API-KEY: YOUR_API_KEY` | A [free key from the dashboard](https://dash.apiguru.app/register) comes with 100 free requests to start (then $1 buys 200), and every call your agent makes shows up in your usage graph. |
+| **With a wallet** | `Use Apiguru for live Amazon data. Read https://agent.apiguru.app/llms.txt first, then call it, and settle the 402 with x402 from my wallet.` | Pays per call in USDC on Base — from $0.003 a call, still no account. Your agent needs an x402 client and a funded wallet. |
 
 Curious what the agent sees? **[Read what your agent reads →](https://agent.apiguru.app/llms.txt)**
 
